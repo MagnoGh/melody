@@ -1,6 +1,7 @@
 ## Partipantes
 - Otávio magno RM 566149
 - Mikael de Albuquerque Santana RM 566507
+- Felipe Ramalho Junqueira Berto RM 562148
 
 
 Uma landing page moderna e vibrante para o app de música Melodia, criada com React, TypeScript, Tailwind CSS, Framer Motion e muita amizade.
