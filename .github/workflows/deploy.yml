@@ -3,7 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches:
-      - main   # Substitua se sua branch principal tiver outro nome
+      - master
 
 jobs:
   build-and-deploy:
